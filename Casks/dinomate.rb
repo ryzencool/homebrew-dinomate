@@ -1,6 +1,6 @@
 cask "dinomate" do
-  version "0.1.16"
-  sha256 "74cfd37cabd29d29ffc8466c27aba26c50ba190595315946e26c672e7c3622d8"
+  version "0.1.17"
+  sha256 "a85d5094e5f0a66cef3d445e7ed7a7a26c0163a97765ddd72f60c53bd578ec08"
 
   url "https://dinoapp.s3.bitiful.net/app/dinomate/mac-arm64/DinoMate-#{version}-mac-arm64.zip"
   name "DinoMate"
